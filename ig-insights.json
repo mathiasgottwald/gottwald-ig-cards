@@ -1,14 +1,5 @@
 [
   {
-    "gemessen_am": "2026-10-03T11:40:17+00:00",
-    "account": {},
-    "posts": [],
-    "fehler": [
-      "account: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-      "media: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-    ]
-  },
-  {
     "gemessen_am": "2026-10-04T12:22:28+00:00",
     "account": {},
     "posts": [],
@@ -532,6 +523,15 @@
   },
   {
     "gemessen_am": "2026-12-02T02:30:57+00:00",
+    "account": {},
+    "posts": [],
+    "fehler": [
+      "account: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+      "media: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    ]
+  },
+  {
+    "gemessen_am": "2026-12-03T07:22:07+00:00",
     "account": {},
     "posts": [],
     "fehler": [
